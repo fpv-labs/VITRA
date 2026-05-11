@@ -330,6 +330,12 @@ class EpisodicDatasetCore(object):
             else:
                 video_path = os.path.join(self.video_root, video_name+'.webm')
             return video_path
+        elif dataset_name == 'egomobile':
+            if self.clip_len is not None:
+                video_path = os.path.join(self.video_root, video_name + '_part' + str(part_index+1) + '.mp4')
+            else:
+                video_path = os.path.join(self.video_root, video_name + '.mp4')
+            return video_path
         else:
             raise ValueError(f'Unknown dataset prefix {dataset_name}')
 
