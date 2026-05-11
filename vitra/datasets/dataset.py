@@ -72,6 +72,11 @@ class FrameDataset(Dataset):
             label_folder = os.path.join(dataset_folder, "Annotation/ego4d_other/episodic_annotations")
             statistics_path = os.path.join(dataset_folder, "Annotation/statistics/ego4d_other_angle_statistics.json")
             video_root = os.path.join(dataset_folder, 'Video/Ego4D_root')
+        elif dataset_name == 'egomobile':
+            annotation_file = os.path.join(dataset_folder, "Annotation/egomobile/episode_frame_index.npz")
+            label_folder = os.path.join(dataset_folder, "Annotation/egomobile/episodic_annotations")
+            statistics_path = os.path.join(dataset_folder, "Annotation/statistics/egomobile_angle_statistics.json")
+            video_root = os.path.join(dataset_folder, 'Video/egomobile_root')
         elif dataset_name == 'robo_dataset':
             root_dir = os.path.join(dataset_folder, "TeleData")
             statistics_path = os.path.join(dataset_folder, "teledata_statistics.json")
